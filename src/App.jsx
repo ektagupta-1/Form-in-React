@@ -8,7 +8,7 @@ function App() {
 
   return (
     <>
-      <div><h1>Project Created </h1></div>
+      <div><h1>Project Created Satya</h1></div>
     </>
   )
 }
